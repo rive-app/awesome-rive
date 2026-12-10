@@ -48,7 +48,6 @@ Table of contents:
     - [Frameworks](#frameworks-1)
   - [Games](#games)
     - [Unity](#unity)
-    - [Bevy](#bevy)
     - [Flutter GameKit](#flutter-gamekit)
     - [Noesis](#noesis-1)
     - [Web/JS](#webjs-1)
@@ -303,11 +302,6 @@ Learn more about the Unity runtime: https://help.rive.app/game-runtimes/unity
 GitHub Repository: https://github.com/rive-app/rive-unity
 
 Official examples: https://github.com/rive-app/rive-unity-examples
-
-### Bevy
-Learn more about the Bevy runtime: https://help.rive.app/game-runtimes/bevy
-
-GitHub Repository: https://github.com/rive-app/rive-bevy
 
 ### Flutter GameKit
 Learn more about the Rive GameKit: https://help.rive.app/rive-gamekit/overview
