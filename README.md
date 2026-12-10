@@ -125,6 +125,8 @@ Table of contents:
 
 - [Rive Animation Viewer](https://forge.mograph.life/apps/rav/) - Open-source local and desktop viewer for `.riv` files with runtime controls, ViewModelInstance debugging, JavaScript configuration editing, standalone export, and MCP remote control. [Source](https://github.com/ivg-design/rive-animation-viewer)
 
+- [ToolBuddy Rive Animation Viewer](https://www.toolbuddy.io/rive-animation-viewer) - Browser viewer for `.riv` files: switch artboards, animations and state machines, set boolean, number and trigger inputs live, try fit and alignment layouts, and log runtime events, input changes and state changes in a timeline recorder.
+
 ---
 
 ## Articles
