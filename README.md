@@ -124,6 +124,8 @@ Table of contents:
 
 - [Rive Animation Viewer](https://forge.mograph.life/apps/rav/) - Open-source local and desktop viewer for `.riv` files with runtime controls, ViewModelInstance debugging, JavaScript configuration editing, standalone export, and MCP remote control. [Source](https://github.com/ivg-design/rive-animation-viewer)
 
+- [rive-mcp](https://rive-mcp.pages.dev) - Free MCP server and local browser studio for creating, editing, linting and rendering `.riv` files. The site includes a studio you can try in the browser. [Source](https://github.com/ODU33104/rive-mcp)
+
 ---
 
 ## Articles
