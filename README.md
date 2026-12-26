@@ -124,6 +124,8 @@ Table of contents:
 
 - [Rive Animation Viewer](https://forge.mograph.life/apps/rav/) - Open-source local and desktop viewer for `.riv` files with runtime controls, ViewModelInstance debugging, JavaScript configuration editing, standalone export, and MCP remote control. [Source](https://github.com/ivg-design/rive-animation-viewer)
 
+- [Motion Port](https://lz020316.github.io/motion-port/) - Preview a Rive state machine in the browser and export a GDevelop extension with a 2D object. The JSON includes the full `.riv` file. [Source](https://github.com/Lz020316/motion-port)
+
 ---
 
 ## Articles
